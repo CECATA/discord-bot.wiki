@@ -5,7 +5,7 @@ Existen dos formas de contribuir al proyecto:
 # Realizar solicitud
 * Ir a la sección de [issues](https://github.com/CECATA/discord-bot/issues) de este [repositorio](https://github.com/CECATA/discord-bot) y crear un nuevo `issue`.
 * Darle un título que resuma el nuevo `comando/funcionalidad`.
-* Explicar en el `cuerpo` como es que funciona el nuevo `comando` y si es que es que requiere, uno o más ejemplos.
+* Explicar en el `cuerpo` como es que funciona el nuevo `comando` y si es que se requiere, uno o más ejemplos.
 * Otorgarle una `etiqueta` o `label` de `enhancement` al `issue`.
 * Enviar tu solicitud.
 
