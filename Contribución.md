@@ -30,7 +30,7 @@ module.exports = {
   }
 }
 ```
-* Cuando se termine de desarrollar la funcionalidad, realizar un [pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork).
+* Cuando se termine de desarrollar la funcionalidad, realizar un [pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) en un nuevo `branch` e indicando a qué `issue` se le referencia.
 
 En caso se tenga que testear el bot, puede seguir esta [guía](https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot) para poder agregarlo a un servidor privado.
 Para el desarrollo del bot se usa la libraría [discord.js](https://www.npmjs.com/package/discord.js). 
